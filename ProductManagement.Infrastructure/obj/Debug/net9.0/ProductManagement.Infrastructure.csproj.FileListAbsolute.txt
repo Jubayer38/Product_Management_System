@@ -1,0 +1,51 @@
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Infrastructure.deps.json
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Infrastructure.dll
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Infrastructure.pdb
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Application.dll
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Core.dll
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Core.pdb
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Application.pdb
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.csproj.AssemblyReference.cache
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.AssemblyInfoInputs.cache
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.AssemblyInfo.cs
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductM.6D34A66C.Up2Date
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.dll
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\refint\ProductManagement.Infrastructure.dll
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.pdb
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ref\ProductManagement.Infrastructure.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Infrastructure.deps.json
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Infrastructure.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Infrastructure.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Application.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Core.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Core.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Application.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.AssemblyInfo.cs
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductM.6D34A66C.Up2Date
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\refint\ProductManagement.Infrastructure.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ref\ProductManagement.Infrastructure.dll
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Infrastructure.deps.json
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Infrastructure.dll
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Infrastructure.pdb
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Application.dll
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Core.dll
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Core.pdb
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\bin\Debug\net9.0\ProductManagement.Application.pdb
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.AssemblyInfo.cs
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductM.6D34A66C.Up2Date
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.dll
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\refint\ProductManagement.Infrastructure.dll
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ProductManagement.Infrastructure.pdb
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Infrastructure\obj\Debug\net9.0\ref\ProductManagement.Infrastructure.dll

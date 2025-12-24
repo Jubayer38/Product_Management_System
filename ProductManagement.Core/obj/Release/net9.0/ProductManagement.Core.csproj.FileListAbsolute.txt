@@ -1,0 +1,24 @@
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\bin\Release\net9.0\ProductManagement.Core.deps.json
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\bin\Release\net9.0\ProductManagement.Core.dll
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\bin\Release\net9.0\ProductManagement.Core.pdb
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.csproj.AssemblyReference.cache
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.AssemblyInfoInputs.cache
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.AssemblyInfo.cs
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.csproj.CoreCompileInputs.cache
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.dll
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\obj\Release\net9.0\refint\ProductManagement.Core.dll
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.pdb
+C:\Users\Turbo\Downloads\Product Management System\Product Management System\ProductManagement.Core\obj\Release\net9.0\ref\ProductManagement.Core.dll
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\bin\Release\net9.0\ProductManagement.Core.deps.json
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\bin\Release\net9.0\ProductManagement.Core.dll
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\bin\Release\net9.0\ProductManagement.Core.pdb
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.csproj.AssemblyReference.cache
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.AssemblyInfoInputs.cache
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.AssemblyInfo.cs
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.csproj.CoreCompileInputs.cache
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.dll
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\obj\Release\net9.0\refint\ProductManagement.Core.dll
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\obj\Release\net9.0\ProductManagement.Core.pdb
+D:\Full-Stack Web Development Course\Practise\Product Management System\ProductManagement.Core\obj\Release\net9.0\ref\ProductManagement.Core.dll
